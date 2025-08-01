@@ -1,0 +1,8 @@
+PyQt6
+textblob
+pymongo
+opencv-python
+torch
+torchvision
+pytesseract
+pillow
